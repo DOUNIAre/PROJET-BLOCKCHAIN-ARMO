@@ -12,6 +12,7 @@ Module ARMO - M1 SSI
 | `block.py` | Block header, hash, proof of work |
 | `blockchain.py` | Mempool, mining, full chain validation, balances + account nonces |
 | `wallet.py` | Key pair + helper to build signed transactions |
+| `comparaison.py` | Teammate's interactive script: from-scratch Ed25519 vs `cryptography` (keys, signatures, cross-verification). Run `python comparaison.py` |
 | `benchmark.py` | ECDSA vs EdDSA timings, sizes, block validation throughput |
 | `tests/` | Unit tests |
 

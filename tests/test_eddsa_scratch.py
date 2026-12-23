@@ -1,3 +1,5 @@
+"""Tests for the teammates' from-scratch Ed25519 (RFC 8032 vectors + cross-check with the library)."""
+
 import os
 import sys
 import unittest

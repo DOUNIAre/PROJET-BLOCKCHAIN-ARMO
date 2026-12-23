@@ -1,3 +1,5 @@
+"""Tests for the teammates' from-scratch ECDSA (secp256k1): correctness, RFC 6979, low-s, cross-checks."""
+
 import os
 import sys
 import unittest

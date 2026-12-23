@@ -1,3 +1,22 @@
+"""
+crypto_interface.py
+-------------------
+THE ONLY FILE THAT TOUCHES CRYPTOGRAPHY.
+
+The blockchain code only calls the 4 functions below. For now they use the
+`cryptography` library (reference implementation). When the teammates finish
+their from-scratch ECDSA / EdDSA, they only have to replace the bodies of
+these functions (or add a new backend) -- nothing else in the project changes.
+
+Conventions (agree on these with the team!):
+  * keys and signatures are exchanged as HEX strings
+  * ECDSA  : secp256k1, SHA-256, private key = 32 bytes, public key = 33 bytes
+             (compressed point), signature = r||s (64 bytes), "low-s" enforced
+  * EdDSA  : Ed25519, private key = 32 bytes (seed), public key = 32 bytes,
+             signature = 64 bytes
+  * message is raw bytes
+"""
+
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec, ed25519
 from cryptography.hazmat.primitives.asymmetric.utils import (
